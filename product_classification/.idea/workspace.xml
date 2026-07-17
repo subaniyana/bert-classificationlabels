@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2e44b106-919d-447e-8a9f-a70120b3e121" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/1_rnn_test.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/2_lstm_test.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_gru/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_gru/src/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_gru/src/dataset.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_gru/src/evaluate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_gru/src/model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_gru/src/predict.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_gru/src/preprocess.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_gru/src/tokenizer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_gru/src/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_lstm/data/processed/test.jsonl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_lstm/data/processed/train.jsonl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_lstm/data/raw/online_shopping_10_cats.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_lstm/models/best_model.pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_lstm/models/vocab.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_lstm/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_lstm/src/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_lstm/src/dataset.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_lstm/src/evaluate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_lstm/src/model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_lstm/src/predict.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_lstm/src/preprocess.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_lstm/src/tokenizer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_lstm/src/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_rnn/logs/2025-10-14_14-30-47/events.out.tfevents.1760423447.LAPTOP-OS8UFPQV.119804.0" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_rnn/logs/2025-10-15_09-05-02/events.out.tfevents.1760490302.LAPTOP-OS8UFPQV.18220.0" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_rnn/logs/2025-10-15_09-14-45/events.out.tfevents.1760490885.LAPTOP-OS8UFPQV.102964.0" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_rnn/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_rnn/src/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_rnn/src/dataset.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_rnn/src/evaluate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_rnn/src/model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_rnn/src/predict.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_rnn/src/preprocess.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_rnn/src/tokenizer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_rnn/src/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/data/processed/test.jsonl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/data/processed/train.jsonl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/data/raw/cmn.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/models/best_model.pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/models/cn_vocab.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/models/en_vocab.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/src/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/src/dataset.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/src/evaluate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/src/model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/src/predict.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/src/preprocess.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/src/tokenizer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq/src/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/data/processed/test.jsonl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/data/processed/train.jsonl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/data/raw/cmn.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/models/best_model.pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/models/cn_vocab.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/models/en_vocab.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/src/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/src/dataset.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/src/evaluate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/src/model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/src/predict.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/src/preprocess.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/src/tokenizer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ch03_traditional_seq_models/review_analysis_seq2seq_attention/review_analysis_seq2seq/src/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../gensimtext/data/online_shopping_10_cats.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../gensimtext/data/word2vec3.kv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../gensimtext/gensimtest1.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../gensimtext/tokenuse.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/deployment.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/product_classification.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/checkpoint/id2label.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/processed/dataset_dict.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/processed/test/data-00000-of-00001.arrow" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/processed/test/dataset_info.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/processed/test/state.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/processed/train/data-00000-of-00001.arrow" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/processed/train/dataset_info.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/processed/train/state.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/processed/valid/data-00000-of-00001.arrow" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/processed/valid/dataset_info.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/processed/valid/state.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/test.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/train.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/valid.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/logs/2026-07-14-14-41-25/events.out.tfevents.1784011285.姜姜姜姜.32276.0" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/configuration/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/configuration/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/process/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/process/dataset.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/process/preprocess.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/runner/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/runner/evaluate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/runner/logs/2026-07-12-22-50-02/events.out.tfevents.1783867802.姜姜姜姜.29060.0" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/runner/logs/2026-07-12-22-51-17/events.out.tfevents.1783867877.姜姜姜姜.14136.0" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/runner/predict.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/runner/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/web/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/web/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/web/schamas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/web/service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../review_smartjudgr_bartcontent/data/raw/in.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../review_smartjudgr_bartcontent/data/raw/out.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_E:/LLMlearn/daima/PythonProject/product_classification" value="3G4SIo1jTBMPuJUdQ9Vo8hdTi2E" />
+    </persistenceIdMap>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="FlaskConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform)); sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo, NoAppException&#10;for module in [&quot;main.py&quot;, &quot;wsgi.py&quot;, &quot;app.py&quot;]:&#10;    try: locals().update(ScriptInfo(app_import_path=module, create_app=None).load_app().make_shell_context()); print(&quot;\nFlask App: %s&quot; % app.import_name); break&#10;    except NoAppException: pass">
+    <envs>
+      <env key="FLASK_APP" value="app" />
+    </envs>
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform)); sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo, NoAppException&#10;for module in [&quot;main.py&quot;, &quot;wsgi.py&quot;, &quot;app.py&quot;]:&#10;    try: locals().update(ScriptInfo(app_import_path=module, create_app=None).load_app().make_shell_context()); print(&quot;\nFlask App: %s&quot; % app.import_name); break&#10;    except NoAppException: pass" />
+    <option name="myEnvs">
+      <map>
+        <entry key="FLASK_APP" value="app" />
+      </map>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;subaniyana&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:subaniyana/bert-classificationlabels.git",
+    "accountId": "cf253f09-c49d-4d33-b063-32ad0dca1a33"
+  }
+}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3G4SIo1jTBMPuJUdQ9Vo8hdTi2E" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Ask" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+      </template>
+    </option>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.preprocess.executor&quot;: &quot;Run&quot;,
+    &quot;Python.train.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/LLMlearn/daima/PythonProject/product_classification/data/raw&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\LLMlearn\daima\PythonProject\product_classification\data\raw" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="E:\LLMlearn\daima\PythonProject\product_classification\checkpoint" />
+      <recent name="E:\LLMlearn\daima\PythonProject\product_classification" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.train">
+    <configuration name="preprocess" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="product_classification" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="HF_ENDPOINT" value="https://hf-mirror.com" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/process" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/process/preprocess.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="train" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="product_classification" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="HF_ENDPOINT" value="https://hf-mirror.com" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/runner" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/runner/train.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Python.preprocess" />
+      <item itemvalue="Python.train" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.preprocess" />
+        <item itemvalue="Python.train" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.32098.74" />
+        <option value="bundled-python-sdk-1cd77e80b48f-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.32098.74" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="2e44b106-919d-447e-8a9f-a70120b3e121" name="更改" comment="" />
+      <created>1783229270307</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1783229270307</updated>
+      <workItem from="1783229271557" duration="22606000" />
+      <workItem from="1783304382870" duration="5950000" />
+      <workItem from="1783754313356" duration="9745000" />
+      <workItem from="1783832614161" duration="5749000" />
+      <workItem from="1783864806542" duration="3451000" />
+      <workItem from="1783930834458" duration="3036000" />
+      <workItem from="1784005778474" duration="8887000" />
+      <workItem from="1784263916667" duration="1392000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/product_classification$train.coverage" NAME="train 覆盖结果" MODIFIED="1783867831504" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/runner" />
+    <SUITE FILE_PATH="coverage/product_classification$preprocess.coverage" NAME="preprocess 覆盖结果" MODIFIED="1784010829323" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/process" />
+  </component>
+</project>
